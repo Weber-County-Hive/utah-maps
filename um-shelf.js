@@ -55,7 +55,7 @@ var HBX = {
     {
       "callNumber": "UM 100.09",
       "slug": "utah-ballot-measures-2026",
-      "name": "MAP 009: What's on Utah's Nov. 3 Ballot"
+      "name": "MAP 009: How Utah Voted on Its Nov. 3 Ballot Questions"
     },
     {
       "callNumber": "UM 100.10",

@@ -117,15 +117,15 @@ const MAPS = [
   }
   ,{
     mapId: "MAP 009",
-    title: "What's on Utah's Nov. 3 Ballot",
+    title: "How Utah Voted on Its Nov. 3 Ballot Questions",
     scope: "Statewide",
     status: "live",
-    summary: "Every local ballot question confirmed from official county ballots and certifications for Nov. 3, 2026, with exact wording, cost estimates and sources, plus statewide Amendments A and B. Amendment B would require 60% voter approval for statewide citizen initiatives that raise taxes.",
+    summary: "Final results for every local ballot question the Hive confirmed for Nov. 3, 2026: 8 passed, 6 did not, 1 was advisory and 3 had no counted vote. Amendment A passed. Amendment B, which would have required 60% approval for statewide citizen tax initiatives, did not.",
     layers: ["Bonds", "Taxes", "New towns", "Change of government", "Citizen referendums", "Advisory"],
     relatedRepos: ["referendum", "Bill-Tracker"],
     pins: 18,
     link: "utah-ballot-measures-2026.html",
-    lastUpdated: "Oct 1, 2026"
+    lastUpdated: "Dec 28, 2026"
   },
   {
     mapId: "MAP 010",
